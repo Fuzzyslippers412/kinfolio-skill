@@ -6,32 +6,22 @@ Say **"Start my Kinfolio search for Rosa"** (with your relative's name). Your as
 
 ## Install
 
-Paste one line into Terminal, sign in to Kinfolio in the browser page that opens, and press **Connect**.
-
-Claude Code:
-
-```
-sh -c "$(curl -fsSL https://kinfolio.xyz/skill/install-claude.sh)"
-```
-
-Codex:
-
-```
-sh -c "$(curl -fsSL https://kinfolio.xyz/skill/install-codex.sh)"
-```
-
-Or add this repository as a plugin marketplace yourself:
+In Claude Code:
 
 ```
 claude plugin marketplace add Fuzzyslippers412/kinfolio-skill
 claude plugin install kinfolio@kinfolio
 ```
 
+Then type `/mcp`, choose **kinfolio**, then **Authenticate**. Sign in to Kinfolio in the browser page that opens and press **Connect**.
+
+Step-by-step instructions for Claude Code and Codex, including removal, are on the Kinfolio help page: https://kinfolio.xyz/help
+
 ## Remove
 
 ```
-sh -c "$(curl -fsSL https://kinfolio.xyz/skill/remove-claude.sh)"
-sh -c "$(curl -fsSL https://kinfolio.xyz/skill/remove-codex.sh)"
+claude plugin uninstall kinfolio@kinfolio
+claude plugin marketplace remove kinfolio
 ```
 
 Then open a research plan in Kinfolio, choose **Manage**, then **Disconnect**.
