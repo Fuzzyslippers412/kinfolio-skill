@@ -46,6 +46,12 @@ Then open a research plan in Kinfolio, choose **Manage**, then **Disconnect**.
 
 It can find a relative by name, add a relative and question from clues you give in chat, start or resume a search, save candidate records with citations, and record which sources were searched. It cannot delete anything, change your family tree, or see another person's notebook. It never types a password, passes a human check, starts a trial or pays. On Ancestry you run the search yourself and the assistant records what you report.
 
+## Where your data goes
+
+- **Kinfolio (kinfolio.xyz):** the relatives, questions, progress and candidate records are read from and saved to your own Kinfolio notebook, and kept there until you delete them.
+- **Archive sites:** to search, your assistant enters the relative's name, place and dates into archive sites in your own browser: open collections such as the Library of Congress, the National Archives Catalog and the Internet Archive, and FamilySearch. Nothing else from your notebook is sent to them.
+- **Nowhere else.** The skill sends no data to any other service.
+
 Help: https://kinfolio.xyz/help · Privacy: https://kinfolio.xyz/privacy · Terms: https://kinfolio.xyz/terms
 
 Kinfolio is independent and is not affiliated with Anthropic, OpenAI, Ancestry or FamilySearch.
