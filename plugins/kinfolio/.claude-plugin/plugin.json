@@ -1,0 +1,9 @@
+{
+  "name": "kinfolio",
+  "version": "1.1.0",
+  "description": "Family-history research with your Kinfolio notebook: find a relative, search archives in your own browser, and save each candidate record with its citation.",
+  "author": {
+    "name": "Kinfolio"
+  },
+  "homepage": "https://kinfolio.xyz"
+}
