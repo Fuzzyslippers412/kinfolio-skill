@@ -1,0 +1,32 @@
+{
+  "name": "kinfolio",
+  "version": "1.1.0",
+  "description": "Family-history research with your Kinfolio notebook: find a relative, search archives in your own browser, and save each candidate record with its citation.",
+  "author": {
+    "name": "Kinfolio",
+    "url": "https://kinfolio.xyz"
+  },
+  "homepage": "https://kinfolio.xyz",
+  "keywords": [
+    "family history",
+    "genealogy",
+    "kinfolio"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Kinfolio",
+    "shortDescription": "Family-history research saved to your Kinfolio notebook",
+    "longDescription": "Family-history research with your Kinfolio notebook: find a relative, search archives in your own browser, and save each candidate record with its citation.",
+    "developerName": "Kinfolio",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://kinfolio.xyz",
+    "defaultPrompt": [
+      "Start my Kinfolio search for Rosa"
+    ]
+  }
+}
