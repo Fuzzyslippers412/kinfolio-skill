@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kinfolio": {
+      "type": "http",
+      "url": "https://kinfolio.xyz/mcp"
+    }
+  }
+}
