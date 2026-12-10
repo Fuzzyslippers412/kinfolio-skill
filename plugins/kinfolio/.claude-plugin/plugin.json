@@ -5,5 +5,7 @@
   "author": {
     "name": "Kinfolio"
   },
-  "homepage": "https://kinfolio.xyz"
+  "homepage": "https://kinfolio.xyz",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://kinfolio.xyz/privacy"
 }
