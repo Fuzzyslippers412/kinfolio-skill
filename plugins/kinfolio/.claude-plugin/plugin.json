@@ -7,5 +7,15 @@
   },
   "homepage": "https://kinfolio.xyz",
   "license": "MIT",
-  "privacyPolicyUrl": "https://kinfolio.xyz/privacy"
+  "keywords": [
+    "family history",
+    "genealogy",
+    "research",
+    "archives"
+  ],
+  "repository": "https://github.com/Fuzzyslippers412/kinfolio-skill",
+  "privacyPolicyUrl": "https://kinfolio.xyz/privacy",
+  "termsOfServiceUrl": "https://kinfolio.xyz/terms",
+  "supportUrl": "https://kinfolio.xyz/help",
+  "documentationUrl": "https://kinfolio.xyz/help"
 }
